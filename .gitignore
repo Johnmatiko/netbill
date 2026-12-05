@@ -1,0 +1,7 @@
+config/.env
+storage/logs/*
+storage/private/*
+storage/backups/*
+storage/uploads/*
+!storage/*/.gitkeep
+*.log
